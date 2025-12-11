@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nusantara Energi | Jejak Lestari Berkelas Memukau</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet"> 
+</head>
+<body>
+
+    <div id="intro-popup" class="intro-popup">
+        <div class="popup-content">
+            <div id="countdown" class="countdown-timer">5</div>
+            <h1 class="popup-message">WELCOME TO THE WEBSITE WHICH FULL OF BENEFICIAL KNOWLEDGE</h1>
+        </div>
+    </div>
+
+    <div id="welcome-screen" class="welcome-screen">
+        <h2 id="welcome-message" class="welcome-message">Memuat Jejak Lestari...</h2>
+        <div class="loader"></div>
+    </div>
+    
+    <nav id="navbar">
+        <div class="nav-logo">Nusantara <span>Energi</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero-video-container">Beranda</a></li>
+            <li><a href="#features-section">Fitur Inti</a></li>
+            <li><a href="#info-widgets-section">Wawasan Futuristik</a></li>
+            <li><a href="#adat-widgets-section">Kearifan Adat</a></li>
+        </ul>
+    </nav>
+
+    <header id="hero-video-container" class="hero-video-container">
+        <video autoplay loop muted id="heroVideo"> 
+            <source src="videoplayback (1).mp4" type="video/mp4">
+            Video Anda tidak didukung.
+        </video>
+        <div class="hero-overlay">
+            <h1 class="wavy-text">Nusantara Energi: Kearifan Lokal untuk Masa Depan</h1>
+            <p class="hero-subtitle">Membangun masa depan yang berkelanjutan. Jelajahi potensi energi terbarukan Indonesia yang berakar kuat pada tradisi leluhur, disajikan secara elegan, mendalam, dan memukau.</p>
+            
+            <div class="hero-controls">
+                <button class="cta-button" onclick="document.getElementById('features-section').scrollIntoView({ behavior: 'smooth' })">JELAJAHI FITUR INTI</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="features-section" class="features-section">
+        <h2>Fitur Inti: Interaktif & Inspiratif</h2>
+        <div class="features-grid">
+            <div class="feature-card clickable-card" data-feature="peta">
+                <i class="icon-map">🗺️</i>
+                <h3>Peta Jejak Energi Lokal</h3>
+                <p>Temukan studi kasus desa mandiri energi di seluruh Indonesia.</p>
+                <button class="expand-btn">Lihat Detail</button>
+            </div>
+            <div class="feature-card clickable-card" data-feature="karbon">
+                <i class="icon-carbon">🧪</i>
+                <h3>Kalkulator Jejak Karbon Nusantara</h3>
+                <p>Hitung emisi Anda dan bandingkan dengan gaya hidup lestari.</p>
+                <button class="expand-btn">Lihat Detail</button>
+            </div>
+            <div class="feature-card clickable-card" data-feature="ensiklopedia">
+                <i class="icon-book">📚</i>
+                <h3>Ensiklopedia Energi Adat</h3>
+                <p>Dokumentasi mendalam kearifan lokal terkait energi terbarukan.</p>
+                <button class="expand-btn">Lihat Detail</button>
+            </div>
+            <div class="feature-card clickable-card" data-feature="virtual">
+                <i class="icon-vr">👓</i>
+                <h3>Jalur Adat Virtual 360°</h3>
+                <p>Pengalaman imersif mengunjungi lokasi energi lestari berbasis kearifan lokal.</p>
+                <button class="expand-btn">Lihat Detail</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="info-widgets-section" class="info-widgets-section">
+        <h2>Wawasan Energi Futuristik 🚀</h2>
+        <div class="widgets-grid">
+            
+            <div class="info-widget clickable-card" data-widget-key="matahari">
+                <h3>Potensi Matahari Tropis ☀️</h3>
+                <p>Indonesia memiliki potensi energi surya tahunan sebesar $\approx 207\ \text{GWP}$. Klik untuk melihat detail.</p>
+            </div>
+            
+            <div class="info-widget clickable-card" data-widget-key="bioenergi">
+                <h3>Bioenergi dari Limbah 🌿</h3>
+                <p>Pengelolaan limbah berpotensi menghasilkan biogas dan biomassa yang signifikan. Klik untuk detail.</p>
+            </div>
+            
+            <div class="info-widget clickable-card" data-widget-key="aruslaut">
+                <h3>Tenaga Arus Laut 🌊</h3>
+                <p>Selat-selat di Indonesia adalah lumbung energi arus laut. Klik untuk memahami OTEC.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="adat-widgets-section" class="adat-widgets-section">
+        <h2>Pusaka Energi Adat 📜</h2>
+        <p class="section-subtitle">5 Warisan Lokal yang Selaras dengan Energi Alternatif Modern.</p>
+        <div class="adat-grid">
+            
+            <div class="adat-card clickable-card" data-adat-key="subak">
+                <span class="adat-icon">💦</span>
+                <h4>Subak Bali</h4>
+                <p>Sistem irigasi, cikal bakal Pembangkit Listrik Tenaga Mikrohidro (PLTMH).</p>
+            </div>
+
+            <div class="adat-card clickable-card" data-adat-key="sasi">
+                <span class="adat-icon">🐚</span>
+                <h4>Sasi Laut Maluku</h4>
+                <p>Aturan adat menjaga ekosistem laut, esensial untuk menjaga potensi Energi Arus Laut.</p>
+            </div>
+
+            <div class="adat-card clickable-card" data-adat-key="rumahadat">
+                <span class="adat-icon">🏠</span>
+                <h4>Arsitektur Rumah Adat</h4>
+                <p>Desain ventilasi alami yang optimal, contoh penerapan Passive Solar Design.</p>
+            </div>
+
+            <div class="adat-card clickable-card" data-adat-key="hutan">
+                <span class="adat-icon">🌳</span>
+                <h4>Hutan Larangan</h4>
+                <p>Menjaga ketersediaan hutan yang penting sebagai sumber material Biomassa Lestari.</p>
+            </div>
+
+            <div class="adat-card clickable-card" data-adat-key="serentak">
+                <span class="adat-icon">🌾</span>
+                <h4>Penanaman Serentak</h4>
+                <p>Sistem tanam yang efisien, relevan untuk produksi Agrofuel (Bahan Bakar Nabati).</p>
+            </div>
+
+        </div>
+    </section>
+    
+    <div id="feature-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">×</span> 
+            <h3 id="modal-title"></h3>
+            
+            <div class="modal-main-content">
+                <div id="modal-description" contenteditable="true" class="editable-content"></div> 
+                <button class="save-edit-btn" style="display: none;">Simpan Perubahan</button>
+            </div>
+
+            <div class="image-gallery-container">
+                <h4>Galeri Pendukung Visual</h4>
+                <div id="image-gallery" class="image-gallery">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="elegant-footer">
+        <div class="footer-grid">
+            <div class="footer-col footer-info">
+                <div class="footer-logo">Nusantara <span>Energi</span></div>
+                <p>Pusat informasi terpadu mengenai kearifan lokal yang diselaraskan dengan inovasi energi terbarukan futuristik untuk masa depan Indonesia yang mandiri.</p>
+                <p class="slogan">"Jejak Lestari Berkelas Memukau."</p>
+            </div>
+            
+            <div class="footer-col footer-links">
+                <h4>Eksplorasi Cepat</h4>
+                <ul>
+                    <li><a href="#features-section">Fitur Inti Interaktif</a></li>
+                    <li><a href="#info-widgets-section">Wawasan Global & Futuristik</a></li>
+                    <li><a href="#adat-widgets-section">Koleksi Pusaka Energi Adat</a></li>
+                    <li><a href="#hero-video-container">Kembali ke Atas</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col footer-contact">
+                <h4>Hubungi Kami</h4>
+                <p>📧 Email: info@nusantaraenergi.com</p>
+                <p>📞 Telepon: +62 812-XXXX-XXXX</p>
+                <p>📍 Alamat: Jl. Kearifan Lokal No. 1, Jakarta</p>
+                <div class="social-icons">
+                    <a href="#" target="_blank">📘</a> 
+                    <a href="#" target="_blank">📸</a> 
+                    <a href="#" target="_blank">🐦</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">© 2025 Nusantara Energi. Hak Cipta Dilindungi. | <a href="#privacy">Kebijakan Privasi</a> | <a href="#terms">Syarat & Ketentuan</a></p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
